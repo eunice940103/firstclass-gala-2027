@@ -1,0 +1,33 @@
+{
+  "name": "firstclass-gala-2027",
+  "version": "1.0.0",
+  "description": "First Class Realty gala registration and staff check-in — Google Apps Script",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "build": "node scripts/build-preview.cjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eunice940103/firstclass-gala-2027.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/eunice940103/firstclass-gala-2027/issues"
+  },
+  "homepage": "https://github.com/eunice940103/firstclass-gala-2027#readme",
+  "dependencies": {
+    "jsqr": "1.4.0",
+    "qrcode-generator": "1.4.4"
+  },
+  "devDependencies": {
+    "pngjs": "7.0.0"
+  },
+  "private": true
+}
